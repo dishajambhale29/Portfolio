@@ -1,0 +1,88 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-label="Personal Portfolio website layout preview">
+  <rect width="800" height="500" fill="#F8FAFC" />
+
+  <!-- Sticky Navbar -->
+  <rect x="28" y="28" width="744" height="48" rx="8" fill="#FFFFFF" stroke="#E5E7EB" />
+  <rect x="46" y="40" width="24" height="24" rx="5" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="58" y="57" text-anchor="middle" font-family="Georgia, serif" font-size="13" fill="#111827">D</text>
+  <text x="80" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="12" font-weight="600" fill="#111827">Disha</text>
+
+  <text x="380" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="600" fill="#111827">Home</text>
+  <text x="428" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">About</text>
+  <text x="476" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Skills</text>
+  <text x="520" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Projects</text>
+  <text x="580" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Services</text>
+  <text x="640" y="56" font-family="system-ui, -apple-system, sans-serif" font-size="11" fill="#64748B">Contact</text>
+
+  <rect x="694" y="39" width="62" height="26" rx="5" fill="#111827" />
+  <text x="725" y="56" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="10" font-weight="500" fill="#FFFFFF">Let's Talk</text>
+
+  <!-- Hero Section Left -->
+  <rect x="52" y="130" width="160" height="24" rx="12" fill="#EFF6FF" stroke="#BFDBFE" />
+  <circle cx="66" cy="142" r="3.5" fill="#2563EB" />
+  <text x="78" y="146" font-family="ui-monospace, monospace" font-size="9.5" fill="#2563EB">HELLO, I'M DISHA</text>
+
+  <text x="52" y="198" font-family="Georgia, serif" font-size="34" font-weight="500" fill="#111827">Building Digital</text>
+  <text x="52" y="238" font-family="Georgia, serif" font-size="34" font-weight="500" fill="#111827">Experiences</text>
+  <text x="52" y="278" font-family="Georgia, serif" font-size="34" font-style="italic" font-weight="500" fill="#2563EB">Through Code.</text>
+
+  <rect x="52" y="302" width="290" height="8" rx="4" fill="#CBD5E1" />
+  <rect x="52" y="318" width="250" height="8" rx="4" fill="#E2E8F0" />
+
+  <rect x="52" y="352" width="124" height="36" rx="6" fill="#111827" />
+  <text x="114" y="374" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#FFFFFF">View My Projects</text>
+  <rect x="188" y="352" width="110" height="36" rx="6" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="243" y="374" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-size="11" font-weight="500" fill="#111827">Contact Me</text>
+
+  <!-- Hero Section Right: Code Editor -->
+  <rect x="404" y="122" width="348" height="236" rx="8" fill="#FFFFFF" stroke="#E5E7EB" />
+  <line x1="404" y1="158" x2="752" y2="158" stroke="#E5E7EB" />
+  <circle cx="424" cy="140" r="3" fill="#CBD5E1" />
+  <circle cx="436" cy="140" r="3" fill="#CBD5E1" />
+  <circle cx="448" cy="140" r="3" fill="#CBD5E1" />
+  <text x="466" y="144" font-family="ui-monospace, monospace" font-size="10.5" fill="#64748B">AppointmentService.java</text>
+
+  <text x="424" y="188" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">01</text>
+  <text x="452" y="188" font-family="ui-monospace, monospace" font-size="11" fill="#2563EB">@Service</text>
+
+  <text x="424" y="212" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">02</text>
+  <text x="452" y="212" font-family="ui-monospace, monospace" font-size="11" fill="#2563EB">public class </text>
+  <text x="538" y="212" font-family="ui-monospace, monospace" font-size="11" fill="#111827">AppointmentService {</text>
+
+  <text x="424" y="236" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">03</text>
+  <text x="468" y="236" font-family="ui-monospace, monospace" font-size="11" fill="#2563EB">public </text>
+  <text x="515" y="236" font-family="ui-monospace, monospace" font-size="11" fill="#111827">Visit book(Patient p) {</text>
+
+  <text x="424" y="260" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">04</text>
+  <text x="484" y="260" font-family="ui-monospace, monospace" font-size="11" fill="#111827">queue.enqueue(p);</text>
+
+  <text x="424" y="284" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">05</text>
+  <text x="484" y="284" font-family="ui-monospace, monospace" font-size="11" fill="#2563EB">return </text>
+  <text x="530" y="284" font-family="ui-monospace, monospace" font-size="11" fill="#111827">scheduler.confirm(p);</text>
+
+  <text x="424" y="308" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">06</text>
+  <text x="468" y="308" font-family="ui-monospace, monospace" font-size="11" fill="#111827">}</text>
+
+  <text x="424" y="332" font-family="ui-monospace, monospace" font-size="11" fill="#94A3B8">07</text>
+  <text x="452" y="332" font-family="ui-monospace, monospace" font-size="11" fill="#111827">}</text>
+  <rect x="463" y="321" width="6" height="13" fill="#2563EB" />
+
+  <!-- Tech chips under editor -->
+  <rect x="404" y="372" width="68" height="24" rx="5" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="438" y="388" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748B">React.js</text>
+  <rect x="480" y="372" width="52" height="24" rx="5" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="506" y="388" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748B">Java</text>
+  <rect x="540" y="372" width="84" height="24" rx="5" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="582" y="388" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748B">Spring Boot</text>
+  <rect x="632" y="372" width="58" height="24" rx="5" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="661" y="388" text-anchor="middle" font-family="ui-monospace, monospace" font-size="9.5" fill="#64748B">MySQL</text>
+
+  <!-- Subtle Bottom Section Preview -->
+  <rect x="28" y="424" width="744" height="48" rx="8" fill="#FFFFFF" stroke="#E5E7EB" />
+  <text x="52" y="453" font-family="ui-monospace, monospace" font-size="10" fill="#2563EB">01 / ABOUT</text>
+  <text x="164" y="453" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">02 / SKILLS</text>
+  <text x="282" y="453" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">03 / PROJECTS</text>
+  <text x="412" y="453" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">04 / SERVICES</text>
+  <text x="542" y="453" font-family="ui-monospace, monospace" font-size="10" fill="#64748B">05 / CONTACT</text>
+  <text x="748" y="453" text-anchor="end" font-family="system-ui, -apple-system, sans-serif" font-size="10" fill="#64748B">Light &amp; Dark Theme</text>
+</svg>
